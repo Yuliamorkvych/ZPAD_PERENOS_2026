@@ -1,0 +1,5 @@
+# Завантажені дані (VHI NOAA, датасет UCI) — генеруються скриптами
+data/
+*.part
+*.zip
+household_power_consumption.txt
