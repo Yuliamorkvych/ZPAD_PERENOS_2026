@@ -1,0 +1,4 @@
+# Дані NOAA завантажуються автоматично при першому запуску
+data/
+*.part
+.streamlit/secrets.toml
