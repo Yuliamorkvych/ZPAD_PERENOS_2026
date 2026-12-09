@@ -1,0 +1,4 @@
+build/
+selftest_out/
+# модель завантажується скриптом preinstall.sh
+models/
